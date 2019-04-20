@@ -8,21 +8,21 @@ FOLLOWING CONCEPTS ARE DEMONSTRATED IN THE SIMULATOR :
 4. Memory Management
 5. Page Replacement
 6. Disk Scheduling
-7. File Allocation
-PROCESS SCHEDULING
-DESCRIPTION
+7. File Allocation  
+PROCESS SCHEDULING  
+DESCRIPTION  
 The process scheduling is the activity of the process manager that handles the removal of the running process from the CPU and the selection of another process on the basis of a particular strategy.Process scheduling is an essential part of a Multiprogramming operating systems. Such operating systems allow more than one process to be loaded into the executable memory at a time and the loaded process shares the CPU using time multiplexing.
 
-FOLLOWING PROBLEMS ARE DEMONSTRATED IN THE SIMULATOR :
+FOLLOWING PROBLEMS ARE DEMONSTRATED IN THE SIMULATOR :  
 1. Shortest Job First 
 2. First Come First Served 
 3. Round Robin	
 4. Priority Scheduling 
-5. Shortest Remaining Time First 
-DEMO:
+5. Shortest Remaining Time First   
+DEMO:  
 
-PROCESS SYNCHRONIZATION
-DESCRIPTION
+PROCESS SYNCHRONIZATION  
+DESCRIPTION  
 Process Synchronization means sharing system resources by processes in a such a way that, Concurrent access to shared data is handled thereby minimizing the chance of inconsistent data. Maintaining data consistency demands mechanisms to ensure synchronized execution of cooperating processes.
 
 FOLLOWING PROBLEMS ARE DEMONSTRATED IN THE SIMULATOR :
