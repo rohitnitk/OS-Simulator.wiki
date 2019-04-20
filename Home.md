@@ -1,6 +1,6 @@
 Welcome to the OS-Simulator wiki!
-OPERATING SYSTEM SIMULATOR
-DEMONSTRATION OF ALL THE PROGRAMS RELATED TO OPERATING SYSTEM·
+# OPERATING SYSTEM SIMULATOR
+## DEMONSTRATION OF ALL THE PROGRAMS RELATED TO OPERATING SYSTEM
 FOLLOWING CONCEPTS ARE DEMONSTRATED IN THE SIMULATOR :
 1. Process Scheduling
 2. Process Synchronization
@@ -9,8 +9,8 @@ FOLLOWING CONCEPTS ARE DEMONSTRATED IN THE SIMULATOR :
 5. Page Replacement
 6. Disk Scheduling
 7. File Allocation  
-PROCESS SCHEDULING  
-DESCRIPTION  
+# PROCESS SCHEDULING  
+## DESCRIPTION  
 The process scheduling is the activity of the process manager that handles the removal of the running process from the CPU and the selection of another process on the basis of a particular strategy.Process scheduling is an essential part of a Multiprogramming operating systems. Such operating systems allow more than one process to be loaded into the executable memory at a time and the loaded process shares the CPU using time multiplexing.
 
 FOLLOWING PROBLEMS ARE DEMONSTRATED IN THE SIMULATOR :  
